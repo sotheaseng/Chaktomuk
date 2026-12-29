@@ -68,6 +68,32 @@ The stadium stands at its real place, rebuilt from map outlines, satellite pictu
 
 ![The Olympic swimming pool](pictures/olympic-pool.jpg)
 
+## Version history
+The download link at the top always gives you the newest version. To update, replace your old `Chaktomuk.exe` with the new one and keep it in the same folder, so your `Music` folder still works.
+
+### v0.3 (29 December 2026)
+**Streets**
+- Every road in the city was checked for walls and buildings standing in the way. Roads with something in them went from 168 to 46, and most of what is left only touches the kerb
+- Lanes no longer run through buildings, and houses no longer stand over the kerb
+- Lane paint follows Street View on the streets that were checked. Many mid-size streets have no paint in real life, so the painted lanes there are gone
+- Many small lanes are now concrete or dirt instead of asphalt
+
+**Temples and yards**
+- Each temple has one golden prayer hall, with plain houses for the monks, tiled yards and shade trees
+- Bare brown yards around houses are paved
+- Better roof colours and sugar palms
+
+### v0.2 (29 December 2026)
+- The National Olympic Stadium, rebuilt at its real place: timed laps, a football match you can join, both pools, joggers and aerobics, and working floodlights
+- Anti-aliasing setting in the Esc menu
+- The picture always stays at full resolution, and it is sharper
+- Fewer stutters while driving
+- Better building heights, roofs and gardens
+
+### v0.1 (29 December 2026)
+- The first public test version: central Phnom Penh on real map data, with its landmarks, markets and riverside
+- Driving, walking, taxi fares, jobs and races, the radio wheel and the vehicle spawn menu
+
 ## Report a problem
 Open **Issues**, then **New issue**, and say where you were and what happened. A screenshot helps. If the game crashed, attach `Chaktomuk-log.txt`, which the game writes in its own folder.
 
