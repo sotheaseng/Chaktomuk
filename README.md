@@ -1,28 +1,111 @@
 # Chaktomuk
 
-An open-world driving game set in Phnom Penh, Cambodia. **Test version**, so expect bugs.
+An open-world driving game set in Phnom Penh, Cambodia. Drive real streets, get out and walk, take taxi fares, race, or just cruise the riverside.
 
-## How to run it
-You need Windows 10 or 11 (64-bit). Nothing has to be installed, and it plays offline.
+**This is a test version, so expect bugs.** Windows only.
 
-1. On this page, open **Releases** on the right and download `Chaktomuk.exe`.
-2. Put it in a folder of its own, on a drive with at least 5 GB free.
-3. Double-click it. The first start takes a little longer while it unpacks.
-4. If Windows shows "Windows protected your PC", that is because the game isn't signed by a registered publisher. If you trust this page, choose **More info**, then **Run anyway**.
-5. Close browsers and other games first. The city uses a lot of memory.
+### [⬇ Download Chaktomuk.exe](https://github.com/sotheaseng/Chaktomuk/releases/latest/download/Chaktomuk.exe)
 
-It has been played on a PC with 16 GB of RAM and an RTX 2060 (6 GB). Weaker PCs may struggle; lower the graphics quality in the game's settings.
+![The Royal Palace seen from the riverside](pictures/palace.jpg)
 
-## Report a problem
-Open **Issues**, then **New issue**, and say where you were and what happened. A screenshot helps. If the game crashed, attach `Chaktomuk-log.txt`, which it writes in the same folder as the game.
+## How to get it running
+You need Windows 10 or 11 (64-bit). It is one portable file: nothing to install, and it plays offline.
+
+1. Download `Chaktomuk.exe` with the link above. You will also find it under **Releases** on this page.
+2. Put it in a new folder of its own, on a drive with at least 5 GB free.
+3. Close browsers and other games. The city uses a lot of memory.
+4. Double-click `Chaktomuk.exe`. It unpacks itself and then builds the whole city, so the menu can take two minutes or more to show.
+5. Start the game. Press **Esc** at any time for settings and the full list of controls.
+
+To remove it, delete the folder.
+
+### If something goes wrong
+| What you see | What to do |
+|---|---|
+| "Windows protected your PC" | The game isn't signed by a registered publisher, so Windows warns about it. If you trust this page, choose **More info**, then **Run anyway**. |
+| The browser holds back the download | It is a new file that few people have downloaded. If you trust this page, choose **Keep**. |
+| Nothing happens after double-clicking | Wait a minute, because it is unpacking. If there is still no window, check that drive C: has at least 2 GB free. |
+| It runs slowly | Press **Esc** and lower the graphics quality. On a laptop, plug in the charger. |
+| It closes by itself or the screen goes white | It has probably run out of memory. Close other apps, lower the graphics quality and start it again. |
+| Your car is stuck | Press **G**. |
+
+It has been played on a PC with 16 GB of RAM and an RTX 2060 (6 GB). Weaker PCs may struggle.
 
 ## Controls
-WASD drive or walk, mouse to look, Space handbrake or jump, P spawn vehicles and set time and weather, M map, J jobs, Q (hold) radio, H horn. The full list is on the Controls page.
+| Key | What it does |
+|---|---|
+| W A S D | Drive or walk |
+| Mouse | Look around |
+| Space | Handbrake, or jump on foot |
+| Shift | Run |
+| F | Get in or out |
+| E | Start a job, order at a shop counter, open the garage |
+| P | Spawn any vehicle, set the time and weather |
+| M | City map and route |
+| J | Jobs and races |
+| T | Take taxi fares |
+| Q | Punch on foot. In a vehicle, hold for the radio wheel |
+| R | Next radio station |
+| H | Horn |
+| C / V | Change camera / look behind |
+| G | Reset a stuck vehicle |
+| N / B | Skip one hour / start or stop rain |
+| Esc | Pause and settings |
+
+To hear your own songs on the radio, put them in the `Music` folder that appears next to the game.
+
+## Report a problem
+Open **Issues**, then **New issue**, and say where you were and what happened. A screenshot helps. If the game crashed, attach `Chaktomuk-log.txt`, which the game writes in its own folder.
+
+## Pictures
+All taken in the game.
+
+![Stung Meanchey flyover](pictures/flyover.jpg)
+*Stung Meanchey flyover*
+
+![Independence Monument](pictures/monument.jpg)
+*Independence Monument*
+
+![Wat Phnom](pictures/wat-phnom.jpg)
+*Wat Phnom*
+
+![Central Market](pictures/central-market.jpg)
+*Central Market*
+
+![The riverside in the evening](pictures/riverside.jpg)
+*The riverside*
+
+![Koh Norea Bridge](pictures/koh-norea-bridge.jpg)
+*Koh Norea Bridge*
+
+![Connexion on Koh Pich](pictures/connexion.jpg)
+*Connexion, Koh Pich*
+
+![Koh Pich arch](pictures/koh-pich-arch.jpg)
+*Koh Pich arch*
+
+![Norodom Boulevard on a rainy night](pictures/norodom-rain.jpg)
+*Norodom Boulevard in the rain*
+
+## Terms
+This game is not open source. You are welcome to download it and play it for free to help test it. Please don't re-upload it, sell it or take it apart. All rights reserved, except for the map data, models and software credited below, which keep their own licences.
 
 ## Credits
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL
 - Building outlines: [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints), ODbL
-- Vehicle models, changed for the game, [CC Attribution](https://creativecommons.org/licenses/by/4.0/): razor24, SalDev73, dakshrajput2020, tnnv, farhad.Guli, wintrez, David_Holiday, minghau (Sketchfab)
+- Vehicle models, changed for the game, all [CC Attribution](https://creativecommons.org/licenses/by/4.0/):
+  - [2015 Hyundai Tucson](https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589) by razor24
+  - [2015 Audi Q7](https://sketchfab.com/3d-models/65917c52e0b24f1289126128600ed7aa) by razor24
+  - [2011 Dacia (Renault) Duster](https://sketchfab.com/3d-models/30bc2e09de66426bb67be72c95fa2476) by razor24
+  - [2014 Fiat Ducato](https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01) by razor24
+  - [Nissan Altima](https://sketchfab.com/3d-models/b0e2cab3e44b4784bb89489d4782954f) by SalDev73
+  - [Mazda 3](https://sketchfab.com/3d-models/8655b41265824913b45612cdd85090aa) by dakshrajput2020
+  - [Mazda CX-5](https://sketchfab.com/3d-models/0ca0354c7b2a41bbb84c835ff046e8e5) by tnnv
+  - [Kia Sportage (SL 2011-2014)](https://sketchfab.com/3d-models/f15205a444fb42f7a2ebf6765a36026a) by farhad.Guli
+  - [Tesla M3 model](https://sketchfab.com/3d-models/3a602469d7874d1397efa67182198705) by wintrez
+  - [Lexus RX300](https://sketchfab.com/3d-models/6f2f754c78794734b794237913ba97cc) by David_Holiday
+  - [Ford Ranger 2002](https://sketchfab.com/3d-models/63515c5e20914d6496d1470ddc366a78) by David_Holiday
+  - [Vino](https://sketchfab.com/3d-models/2205f4e69bc64df3aab03c71ab9d7492) by minghau
 - Made with [three.js](https://threejs.org) and [Electron](https://www.electronjs.org)
 
 Characters, shops and brands are invented. Not affiliated with any real business shown on the map.
