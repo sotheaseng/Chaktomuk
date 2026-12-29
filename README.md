@@ -25,7 +25,7 @@ To remove it, delete the folder.
 | "Windows protected your PC" | The game isn't signed by a registered publisher, so Windows warns about it. If you trust this page, choose **More info**, then **Run anyway**. |
 | The browser holds back the download | It is a new file that few people have downloaded. If you trust this page, choose **Keep**. |
 | Nothing happens after double-clicking | Wait a minute, because it is unpacking. If there is still no window, check that drive C: has at least 2 GB free. |
-| It runs slowly | Press **Esc** and lower the graphics quality. On a laptop, plug in the charger. |
+| It runs slowly | Press **Esc** and lower **Graphics**, which takes effect the next time you start the game. You can also set **Anti-aliasing** to FXAA or Off, which works straight away. The game never lowers its resolution by itself. On a laptop, plug in the charger. |
 | It closes by itself or the screen goes white | It has probably run out of memory. Close other apps, lower the graphics quality and start it again. |
 | Your car is stuck | Press **G**. |
 
@@ -53,6 +53,20 @@ It has been played on a PC with 16 GB of RAM and an RTX 2060 (6 GB). Weaker PCs 
 | Esc | Pause and settings |
 
 To hear your own songs on the radio, put them in the `Music` folder that appears next to the game.
+
+## The National Olympic Stadium
+The stadium stands at its real place, rebuilt from map outlines, satellite pictures and photos. You can walk all of it: the painted stands, the rim, the grandstand, the indoor hall, the promenade and the pools.
+
+- **Run a timed lap:** stand on the finish line, in front of the grandstand, and press **E**. The game saves your best 400 metres.
+- **Kick the ball:** walk up to it and press **E**. A match is played every day from 15:30 to 19:45, and you can join in. The score is on the big screen.
+- **Swim:** walk into either pool, or jump off the diving tower.
+- **Best times to visit:** early morning and from about 17:00, when the joggers and the dance aerobics classes are out. After dark the floodlights come on.
+
+![The Olympic Stadium in the afternoon](pictures/olympic-stadium.jpg)
+
+![The Olympic Stadium under floodlights](pictures/olympic-stadium-night.jpg)
+
+![The Olympic swimming pool](pictures/olympic-pool.jpg)
 
 ## Report a problem
 Open **Issues**, then **New issue**, and say where you were and what happened. A screenshot helps. If the game crashed, attach `Chaktomuk-log.txt`, which the game writes in its own folder.
